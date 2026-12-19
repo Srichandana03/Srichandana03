@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Professional journey timeline">
+  <rect width="1280" height="420" rx="18" fill="#0B1736"/>
+  <line x1="40" y1="210" x2="1240" y2="210" stroke="#1E3A8A" stroke-width="6" stroke-linecap="round"/>
+  <line x1="40" y1="210" x2="1240" y2="210" stroke="#3B9CFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 14"><animate attributeName="stroke-dashoffset" from="48" to="0" dur="2.5s" repeatCount="indefinite"/></line>
+  <polygon points="1240,200 1260,210 1240,220" fill="#3B9CFF"/>
+  <line x1="110" y1="158" x2="110" y2="210" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="110" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="110" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(30,78)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">2023</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">B.Tech Begins</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">AI &amp; ML, Anurag Univ.</text>
+  </g>
+  <line x1="287" y1="210" x2="287" y2="262" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="287" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="287" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(207,262)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">MAY 2025</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Day One</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">Joined GitHub</text>
+  </g>
+  <line x1="464" y1="158" x2="464" y2="210" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="464" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="464" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(384,78)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">JUN–OCT 2025</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Full-Stack Reps</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">MERN, MEAN, healthcare</text>
+  </g>
+  <line x1="641" y1="210" x2="641" y2="262" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="641" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="641" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(561,262)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">FEB–APR 2026</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Backends + Data</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">Java, Airbnb analysis</text>
+  </g>
+  <line x1="818" y1="158" x2="818" y2="210" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="818" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="818" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(738,78)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#FBBF24" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">MAY–OCT 2026</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">AI/ML Intern</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">Mentroid · chatbot, ML</text>
+  </g>
+  <line x1="995" y1="210" x2="995" y2="262" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="995" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="995" cy="210" r="5" fill="#60A5FA"></circle>
+  <g transform="translate(915,262)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">MAY–SEP 2026</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Agents + RAG</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">Shadow-CEO, Legal AI</text>
+  </g>
+  <line x1="1172" y1="158" x2="1172" y2="210" stroke="#3B9CFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="1172" cy="210" r="13" fill="#0B1736" stroke="#3B9CFF" stroke-width="4"/>
+  <circle cx="1172" cy="210" r="5" fill="#FBBF24"><animate attributeName="r" values="5;8;5" dur="1.6s" repeatCount="indefinite"/></circle>
+  <g transform="translate(1092,78)">
+    <rect width="160" height="80" rx="12" fill="#0F2150" stroke="#FBBF24" stroke-width="2"/>
+    <text x="14" y="22" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1">NOW</text>
+    <text x="14" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Shipping AI</text>
+    <text x="14" y="65" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#BFDBFE">TalentIQ + Sofzenix</text>
+  </g>
+  <text x="640" y="402" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#93C5FD" text-anchor="middle" letter-spacing="2">B.TECH AI &amp; ML · CGPA 8.6 · CLASS OF 2027</text>
+</svg>

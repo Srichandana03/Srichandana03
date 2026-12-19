@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Think first, code later. The best AI starts as a good question.">
+  <defs><linearGradient id="q" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1736"/><stop offset="1" stop-color="#14327A"/></linearGradient></defs>
+  <rect width="1200" height="150" rx="18" fill="url(#q)"/>
+  <rect x="0" y="0" width="8" height="150" rx="4" fill="#3B9CFF"/>
+  <text x="48" y="100" font-family="Georgia, serif" font-size="110" fill="#3B9CFF" opacity="0.35">“</text>
+  <text x="110" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#FFFFFF">Think first, code later — the best AI</text>
+  <text x="110" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#FFFFFF">starts as a good question.</text>
+  <text x="1150" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#93C5FD" text-anchor="end" letter-spacing="1">— SRICHANDANA PEDDI</text>
+</svg>

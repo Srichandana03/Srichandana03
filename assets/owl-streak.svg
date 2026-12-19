@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img" aria-label="Streak owl illustration">
+  <rect width="560" height="300" rx="18" fill="#0D1B3E" stroke="#1E6BFF" stroke-width="2"/>
+  <!-- moon -->
+  <circle cx="60" cy="56" r="26" fill="#E0F2FE"/><circle cx="72" cy="48" r="24" fill="#0D1B3E"/>
+  <g fill="#93C5FD">
+    <circle cx="250" cy="40" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="40" cy="150" r="1.8"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="265" cy="170" r="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="110" cy="30" r="1.6"><animate attributeName="opacity" values="1;0.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- branch -->
+  <rect x="24" y="262" width="250" height="14" rx="7" fill="#1E3A8A"/>
+  <ellipse cx="46" cy="258" rx="14" ry="7" fill="#2563EB" transform="rotate(-25 46 258)"/>
+  <ellipse cx="256" cy="258" rx="14" ry="7" fill="#2563EB" transform="rotate(25 256 258)"/>
+  <!-- owl -->
+  <g transform="translate(150,140)">
+    <polygon points="-62,-58 -72,-98 -28,-80" fill="#1D4ED8"/>
+    <polygon points="62,-58 72,-98 28,-80" fill="#1D4ED8"/>
+    <ellipse cx="-70" cy="50" rx="20" ry="58" fill="#1D4ED8" transform="rotate(8 -70 50)"/>
+    <ellipse cx="70" cy="50" rx="20" ry="58" fill="#1D4ED8" transform="rotate(-8 70 50)"/>
+    <ellipse cx="0" cy="20" rx="78" ry="100" fill="#2563EB"/>
+    <ellipse cx="0" cy="62" rx="48" ry="52" fill="#DBEAFE"/>
+    <g fill="none" stroke="#93C5FD" stroke-width="3" stroke-linecap="round">
+      <path d="M-24 38 q12 12 24 0 q12 12 24 0"/>
+      <path d="M-30 62 q15 12 30 0 q15 12 30 0"/>
+      <path d="M-24 86 q12 12 24 0 q12 12 24 0"/>
+    </g>
+    <circle cx="-30" cy="-25" r="34" fill="#DBEAFE"/><circle cx="30" cy="-25" r="34" fill="#DBEAFE"/>
+    <circle cx="-30" cy="-25" r="23" fill="#FFFFFF" stroke="#0B1736" stroke-width="4"/>
+    <circle cx="30" cy="-25" r="23" fill="#FFFFFF" stroke="#0B1736" stroke-width="4"/>
+    <circle cx="-28" cy="-24" r="11" fill="#0B1736"/><circle cx="32" cy="-24" r="11" fill="#0B1736"/>
+    <circle cx="-24" cy="-29" r="4" fill="#FFFFFF"/><circle cx="36" cy="-29" r="4" fill="#FFFFFF"/>
+    <ellipse cx="-30" cy="-25" rx="24" ry="0" fill="#2563EB"><animate attributeName="ry" values="0;0;24;0;0" keyTimes="0;0.9;0.94;0.98;1" dur="4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="30" cy="-25" rx="24" ry="0" fill="#2563EB"><animate attributeName="ry" values="0;0;24;0;0" keyTimes="0;0.9;0.94;0.98;1" dur="4s" repeatCount="indefinite"/></ellipse>
+    <polygon points="0,10 -10,-10 10,-10" fill="#FBBF24"/>
+    <ellipse cx="-22" cy="122" rx="13" ry="5" fill="#FBBF24"/><ellipse cx="22" cy="122" rx="13" ry="5" fill="#FBBF24"/>
+  </g>
+  <!-- text -->
+  <text x="300" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#60A5FA" letter-spacing="3">STREAK GUARDIAN</text>
+  <text x="300" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">Hoot, keep</text>
+  <text x="300" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">it alive.</text>
+  <text x="300" y="206" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#BFDBFE">Commit daily and the owl</text>
+  <text x="300" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#BFDBFE">stays awake.</text>
+  <g fill="#3B9CFF">
+    <circle cx="306" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="332" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="358" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="384" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="410" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="436" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="462" cy="252" r="7"><animate attributeName="opacity" values="1;0.25;1" dur="2.1s" begin="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

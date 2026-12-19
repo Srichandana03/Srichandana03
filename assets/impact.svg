@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Impact at a glance">
+  <g transform="translate(15,15)">
+    <rect width="270" height="160" rx="16" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <rect x="20" y="22" width="36" height="4" rx="2" fill="#3B9CFF"/>
+    <text x="20" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#60A5FA">28/28</text>
+    <text x="20" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Corrupted claims caught</text>
+    <text x="20" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#93C5FD">Legal AI 6-layer verification chain</text>
+  </g>
+  <g transform="translate(315,15)">
+    <rect width="270" height="160" rx="16" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <rect x="20" y="22" width="36" height="4" rx="2" fill="#3B9CFF"/>
+    <text x="20" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#60A5FA">0.33→0.42</text>
+    <text x="20" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Retrieval F1 lift</text>
+    <text x="20" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#93C5FD">Summary-Augmented Chunking</text>
+  </g>
+  <g transform="translate(615,15)">
+    <rect width="270" height="160" rx="16" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <rect x="20" y="22" width="36" height="4" rx="2" fill="#3B9CFF"/>
+    <text x="20" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#60A5FA">7</text>
+    <text x="20" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Specialised AI agents</text>
+    <text x="20" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#93C5FD">Shadow-CEO orchestration framework</text>
+  </g>
+  <g transform="translate(915,15)">
+    <rect width="270" height="160" rx="16" fill="#0F2150" stroke="#1E6BFF" stroke-width="2"/>
+    <rect x="20" y="22" width="36" height="4" rx="2" fill="#3B9CFF"/>
+    <text x="20" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#60A5FA">17</text>
+    <text x="20" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Chatbot intents shipped</text>
+    <text x="20" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#93C5FD">Mentroid coaching ERP intern</text>
+  </g>
+</svg>
